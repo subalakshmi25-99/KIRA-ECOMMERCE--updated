@@ -1,0 +1,241 @@
+1. What is a class?
+A class is a blueprint or template for creating objects. It defines attributes (variables) and behaviors (methods).
+
+
+
+class Car {
+    String color;
+    void drive() {
+        System.out.println("Car is driving");
+    }
+}
+2. What is an object?
+An object is an instance of a class. It represents a real-world entity and has state and behavior.
+
+
+Car myCar = new Car();
+3. What are keywords?
+Keywords are reserved words in Java that have predefined meanings and cannot be used as identifiers.
+
+Examples: class, public, static, int, new, return
+
+4. What are identifiers in Java?
+Identifiers are names used to identify classes, methods, variables, and objects.
+
+Example:
+
+int age;  // 'age' is an identifier
+5. Rules for identifiers in Java:
+Must begin with a letter, $, or _
+
+Cannot start with a digit
+
+Cannot be a Java keyword
+
+Can contain letters, digits, $, and _
+
+Are case-sensitive
+
+No whitespace
+
+Valid: myName, _count, $value, emp2
+Invalid: 2num, class, my name
+
+6. Difference between JDK, JRE, and JVM
+Term	Description
+JVM	Java Virtual Machine – Executes Java bytecode
+JRE	Java Runtime Environment – JVM + libraries needed to run Java apps
+JDK	Java Development Kit – JRE + development tools (e.g., javac, java)
+
+7. Difference between Compiler and Interpreter
+Feature	Compiler	Interpreter
+Action	Translates entire code at once	Translates code line by line
+Speed	Faster execution	Slower
+Java	javac compiler	JVM acts like an interpreter
+
+8. What is JIT Compiler?
+Just-In-Time (JIT) compiler improves performance by compiling bytecode into native machine code at runtime inside JVM.
+
+9. Packages implicitly imported in Java
+Only java.lang is implicitly imported.
+
+Contains classes like String, System, Math, Object, etc.
+
+10. In System.out.println(); explain:
+Part	Meaning
+System	A class in java.lang package
+out	A static member of System – represents output stream
+println()	Method used to print output with a newline
+
+11. Difference between print() and println()
+Method	Description
+print()	Prints without a newline
+println()	Prints and moves to next line
+
+12. Purpose of javac command
+The javac command is used to compile Java source files into bytecode (.class files).
+
+bash
+Copy
+Edit
+javac Hello.java
+13. Difference between Compile-time and Run-time
+Type	Description
+Compile-time	Errors detected during code compilation (e.g., syntax errors)
+Run-time	Errors during program execution (e.g., divide by zero)
+
+14. What are tokens? List types.
+Tokens are the smallest meaningful units in a Java program.
+
+Types:
+
+Keywords
+
+Identifiers
+
+Literals
+
+Operators
+
+Separators (e.g., ;, ,, {}, ())
+
+15. What are literals?
+Literals are constant values assigned to variables.
+
+Examples: 10, 'A', "Hello", true, 3.14
+
+16. List all primitive data types with default values and sizes
+Data Type	Size	Default Value
+byte	1 byte	0
+short	2 bytes	0
+int	4 bytes	0
+long	8 bytes	0L
+float	4 bytes	0.0f
+double	8 bytes	0.0d
+char	2 bytes	'\u0000'
+boolean	1 bit	false
+
+17. Primitive data types in increasing order of size:
+boolean < byte < short < char < int < float < long < double
+
+18. Why does float (4 bytes) > long (8 bytes) in range?
+Even though long is 8 bytes, float stores approximate decimal values (floating-point) using scientific notation, allowing a wider range (but less precision).
+
+19. What is type casting? List types.
+Type casting is the process of converting one data type into another.
+
+Types:
+
+Widening (Implicit): Smaller to larger type
+int → long
+
+Narrowing (Explicit): Larger to smaller type
+double → int
+
+20. Disadvantage of narrowing
+Data loss may occur.
+
+Precision loss when converting double to int, etc.
+
+21. Can we convert boolean into int in Java?
+❌ No – Boolean cannot be converted to int.
+
+22. Can we convert char into int?
+✅ Yes – Unicode value is used.
+
+
+char ch = 'A';
+int num = ch;  // 65
+23. Can we convert char into long?
+✅ Yes, implicitly using widening.
+
+24. Can we convert long into char?
+✅ Yes, but explicit casting is required:
+
+long l = 65;
+char ch = (char) l;  // 'A'
+25. Can we convert double into char?
+✅ Yes, using explicit cast:
+
+
+double d = 66.0;
+char ch = (char) d;  // 'B'
+
+26. What is typecast operator?
+(dataType) is the typecast operator used to convert one type to another.
+
+
+int x = (int) 3.14;  // x = 3
+
+27. Define operators
+Operators are symbols used to perform operations.
+
+28. Unary, Binary, and Ternary Operators
+Type	Example	Description
+Unary	++a, --b, !flag	Works on one operand
+Binary	a + b, x > y	Works on two operands
+Ternary	(a > b) ? x : y	Three operands
+
+1. What is a Class in Java?
+A class in Java is a user-defined blueprint or prototype from which objects are created. It defines state (variables) and behavior (methods) for its objects.
+
+📘 Definition:
+A class is a logical construct that encapsulates data and methods to define an object’s behavior and characteristics.
+
+🧠 Syntax:
+java
+Copy
+Edit
+class ClassName {
+    // data members (variables)
+    // methods (functions)
+}
+🛠️ Real-Time Example:
+Imagine you're designing a system for a bank. You can create a class named Account to represent customer accounts.
+
+java
+Copy
+Edit
+class Account {
+    // Fields (state)
+    String accountHolder;
+    double balance;
+
+    // Method (behavior)
+    void deposit(double amount) {
+        balance += amount;
+        System.out.println("Deposited: " + amount);
+    }
+
+    void showBalance() {
+        System.out.println("Current Balance: " + balance);
+    }
+}
+Now, you can create objects (instances) of this class to represent individual customer accounts.
+
+java
+Copy
+Edit
+public class Bank {
+    public static void main(String[] args) {
+        Account acc1 = new Account();  // Object creation
+        acc1.accountHolder = "Subalakshmi";
+        acc1.deposit(5000);
+        acc1.showBalance();
+    }
+}
+📌 Key Points:
+A class is like a template or blueprint.
+
+It defines what an object knows (fields) and what it does (methods).
+
+Objects are created using the new keyword from a class.
+
+You can define constructors, methods, and variables inside a class.
+
+🧾 In Summary:
+Feature	Description
+Class	Blueprint for creating objects
+Syntax	class ClassName {}
+Components	Variables + Methods
+Real World	Car, Person, Student, Account

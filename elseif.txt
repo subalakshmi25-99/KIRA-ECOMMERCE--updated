@@ -1,0 +1,23 @@
+import java.util.Scanner;
+class elseif{
+public static void main(String[]args){
+int actualpassword=4545;
+String email="suba@gmail.com";
+Scanner scan=new Scanner(System.in);
+System.out.println("enter the password");
+int userenterpassword=scan.nextInt();
+System.out.println("enter the emailid");
+String useremail=scan.nextLine();
+if(email==useremail){
+if(actualpassword==userenterpassword){
+System.out.println("Login Successfully");
+}
+else{
+System.out.println("Invalid Credentials");
+}
+}
+else{
+System.out.println("Email or password is wrong");
+}
+}
+}

@@ -1,0 +1,35 @@
+SMOKE TESTING
+TS01_Verify that user can be able to navigate to the home page by using valid URL
+TS02_Verify that user can be able to click search textfield should be clickable
+TS03_Verify that user can be able to view sub categories by clicking New category
+TS03_Verify that user can be able to view sub categories by clicking Women category
+TS04_Verify that user can be able to view sub categories by clicking Men category
+TS05_Verify  that user can be able to view sub categories by clicking Kids category
+TS06_Verify  that user can be able to view sub categories by clicking Brands category
+TS07_Verify  that user can be able to view sub categories by clicking Sports category
+TS08_Verify  that user can be able to view sub categories by clicking Collections category
+TS09_Verify  that user can be able to view sub categories by clicking Sale category
+TS10_Verify  that user can be able to view sub categories by clicking Help & Support category
+TS11_Verify  that user can be able to click My Bag should be clickable
+TS12_Verify  that user can be able to click sign -in icon should be clickable
+TS13_Verify  that user can be able to view / scroll down to the middle of the application
+TS14_Verify that user can be able to download the application
+TS15_Verify that user can be able to swipe right / left to view the sub categories 
+FUNCTIONALITY TESTING
+TS16_Verify that the search textfield should have the placeholder as "Search for shoes,clothes,etc."
+TS17_Verify that  when user place cursor on the search textfield it should be highlighted in blue colour
+TS18_Verify that when user clicks sign-in button it should be displayed sign-in page
+TS19_Verify that when user clicks create your zappos account it should be displayed create account page 
+TS20_Verify that Email address textfield should have the placeholder as "Email Address"
+TS21_Verify that  when user place cursor on the Email address textfield it should be highlighted in blue colour
+TS22_Verify that  when user place cursor on the Join the party it should be highlighted in blue colour
+TS23_Verify that  when user place cursor on the sub categories links of About zappos it should be highlighted in blue colour and underlined also
+TS24_Verify that  when user place cursor on the sub categories links of Customer services it should be highlighted in blue colour and underlined also
+TS25_Verify that  when user place cursor on the sub categories links of Resources it should be highlighted in blue colour and underlined also
+TS26_Verify that  when user place cursor on the sub categories links of Explore zappos it should be highlighted in blue colour and underlined also
+TS27_Verify that  when user place cursor on the Terms of Use/Privacy Policy/Fur Policy/Interest-Based Ads/24/7 Customer Service it should be highlighted in blue colour and underlined also
+TS28_Verify that when user clicks the any link in the application it should displayed the appropirate page 
+TS29_Verify that when user able to slide the image by using both left/right slide button and when user place cursor it should be highlighted in bule colour & turns black colour when user clicks it.
+TS30_Verify that when user place the cursor on the colour field it should displayed the combination of the colour on that particular product as a text.
+INTEGRATION TESTING
+TS31_Verify that 

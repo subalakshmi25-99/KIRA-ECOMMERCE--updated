@@ -1,0 +1,32 @@
+server:
+  port: 9090
+
+
+
+application:
+  title: Api Gateway
+  version: SNAPSHOT-1.0.0
+spring-boot:
+  version: 2.5.7
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: customer-service
+          uri: lb://CUSTOMER-SERVICE
+          predicates:
+            - Path=/api/v1/customer/**
+        - id: fraud-check-service
+          uri: lb://FRAUD-CHECK-SERVICE
+          predicates:
+            - Path=/api/v1/fraud-check/**
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka

@@ -1,0 +1,22 @@
+server:
+  port: 8761
+
+  application:
+    title: Discovery Server
+    version: SNAPSHOT-1.0
+    spring-boot:
+      version: 2.5.7
+
+  spring:
+    application:
+      name: discovery-server
+
+  eureka:
+
+    instance:
+      hostname: localhost
+      prefer-ip-address: true
+
+  client:
+    fetch-registry: false
+    register-with-eureka: false
